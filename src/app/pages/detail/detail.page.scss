@@ -1,0 +1,152 @@
+/* ========================================
+   Detail Page Styles
+   ======================================== */
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+
+  ion-spinner {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: 12px;
+
+  .error-icon {
+    font-size: 64px;
+    color: var(--ion-color-warning);
+    opacity: 0.7;
+  }
+
+  .error-text {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    color: var(--text-secondary);
+  }
+}
+
+.detail-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Hero image */
+.hero-section {
+  position: relative;
+  width: 100%;
+  max-height: 500px;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, var(--bg-dark) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+/* Info */
+.info-section {
+  padding: 0 24px 40px;
+  margin-top: -40px;
+  position: relative;
+  z-index: 2;
+}
+
+.detail-genre {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent-color);
+  display: inline-block;
+  margin-bottom: 8px;
+  background: rgba(232, 171, 58, 0.12);
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--accent-color);
+}
+
+.detail-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+
+  @media (min-width: 600px) {
+    font-size: 36px;
+  }
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.detail-year {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.meta-separator {
+  color: var(--text-secondary);
+  opacity: 0.3;
+}
+
+.detail-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+
+  ion-icon {
+    font-size: 16px;
+  }
+
+  .star-value {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-left: 6px;
+    font-weight: 600;
+  }
+}
+
+.detail-description {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+
+  @media (min-width: 600px) {
+    font-size: 16px;
+  }
+}

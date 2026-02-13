@@ -1,0 +1,46 @@
+// ========================================
+// Movie Vault - Theme Variables
+// Cinematic dark theme with warm gold accents
+// ========================================
+
+// Google Fonts import
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  // Core palette
+  --bg-dark: #0d0f14;
+  --surface-dark: #161921;
+  --card-bg: #1a1d28;
+  --accent-color: #e8ab3a;
+  --accent-glow: rgba(232, 171, 58, 0.2);
+  --text-primary: #f0ede6;
+  --text-secondary: #8b8d97;
+
+  // Ionic overrides
+  --ion-background-color: var(--bg-dark);
+  --ion-toolbar-background: var(--surface-dark);
+  --ion-toolbar-color: var(--text-primary);
+  --ion-text-color: var(--text-primary);
+  --ion-item-background: var(--card-bg);
+
+  --ion-color-primary: #e8ab3a;
+  --ion-color-primary-rgb: 232, 171, 58;
+  --ion-color-primary-contrast: #000000;
+  --ion-color-primary-contrast-rgb: 0, 0, 0;
+  --ion-color-primary-shade: #cc9633;
+  --ion-color-primary-tint: #eab34e;
+}
+
+ion-toolbar {
+  --border-width: 0 !important;
+
+  ion-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+}
+
+ion-content {
+  --background: var(--bg-dark);
+}

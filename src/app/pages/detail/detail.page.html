@@ -1,0 +1,60 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" text="" color="warning"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ movie?.title || 'Detalle' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <!-- Loading -->
+  <div class="loading-container" *ngIf="isLoading">
+    <ion-spinner name="crescent" color="warning"></ion-spinner>
+  </div>
+
+  <!-- Error -->
+  <div class="error-container" *ngIf="errorMessage && !isLoading">
+    <ion-icon name="cloud-offline-outline" class="error-icon"></ion-icon>
+    <p class="error-text">{{ errorMessage }}</p>
+  </div>
+
+  <!-- Movie detail -->
+  <div class="detail-wrapper" *ngIf="movie && !isLoading">
+
+    <!-- Hero image -->
+    <div class="hero-section">
+      <img
+        [src]="movie.image_url"
+        [alt]="movie.title"
+        class="hero-image"
+        loading="lazy"
+        width="400"
+        height="600"
+      />
+      <div class="hero-gradient"></div>
+    </div>
+
+    <!-- Info section -->
+    <div class="info-section">
+      <span class="detail-genre">{{ movie.genre }}</span>
+      <h1 class="detail-title">{{ movie.title }}</h1>
+
+      <div class="detail-meta">
+        <span class="detail-year">{{ movie.year }}</span>
+        <span class="meta-separator">|</span>
+        <div class="detail-stars">
+          <ion-icon
+            *ngFor="let star of getStars(movie.stars)"
+            [name]="star"
+            color="warning"
+          ></ion-icon>
+          <span class="star-value">{{ movie.stars }}</span>
+        </div>
+      </div>
+
+      <p class="detail-description">{{ movie.description }}</p>
+    </div>
+  </div>
+</ion-content>
